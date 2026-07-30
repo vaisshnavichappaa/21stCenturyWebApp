@@ -484,7 +484,7 @@
 
         // Load questions from backend
         function loadQuestions() {
-            fetch(`http://localhost:3000/api/questions/${categoryId}`)
+            fetch(`https://two1stcenturywebapp.onrender.com/api/questions/${categoryId}`)
                 .then(response => response.json())
                 .then(data => {
                     if (!data || data.length === 0) {
